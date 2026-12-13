@@ -110,8 +110,7 @@ For prose-form storytelling about why the architecture is this way, see [`PROJEC
 |---|---|---|---|
 | YouTube (transcripts) | Source of video captions | None (public) for official captions; OAuth for member-only | No captions available → fall back to audio + Whisper |
 | Fuel iX LLM gateway | Summarization | `FUELIX_API_KEY` env var | Gateway down → retry with backoff; cost cap halts batch |
-| yt-dlp | Drive-hosted video ingestion (replaced google-api-python-client in PR #5) | Public download — no auth | Private Drive video → yt-dlp fails; escalate to user |
-| rclone | Google Drive upload mirror (`sync-drive`) | OAuth token in `~/.config/rclone/rclone.conf` | rclone config missing → surface error; Drive quota exceeded → surface warning |
+| rclone | Drive-hosted video ingestion (`scripts/drive_transcript.py`; replaced yt-dlp 2026-08-10, whose playback endpoint Workspace policy blocks with 403) and the Google Drive upload mirror (`sync-drive`) | OAuth token in `~/.config/rclone/rclone.conf` (remote from `YT_NOTES_RCLONE_REMOTE`) | Download timeout, non-zero exit or no output file → `DriveTranscriptError`; rclone config missing → surface error; Drive quota exceeded → surface warning |
 
 ## Threat model
 
