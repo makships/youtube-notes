@@ -19,6 +19,41 @@ Chronological record of meaningful work sessions on this project. Appended by th
 
 ---
 
+## Lean Wrap — 2026-12-13 (public launch follow-through: account rename, profile, portfolio)
+
+### Shipped
+- youtube-notes: account references point at makships after the GitHub rename (#4); uv.lock refreshed, Dependabot open alerts 82 → 0 (#5).
+- Rename migration: 25 local repos repointed to makships, each with a repo-local credential helper; global git identity set to the makships no-reply email.
+- GitHub profile: profile README repo `makships/makships` (intro, public project table, and a private-build row linking the Halcyon write-up, makships/makships#1); name, bio and website set; four public repos pinned, youtube-notes first.
+- Portfolio (career-portfolio #47 to #52): youtube-notes page public; public or private repo badges; value-then-proof copy on all 13 cards; "Builds" renamed "AI Projects" and nav "Work" renamed "Case Studies", in Title Case; one project icon per card (Lucide inline, Gemini mark for the Gemini dashboard); Halcyon featured on the homepage. Each verified live after the Cloudflare check passed.
+- Global hook fix: `git-branch-drift-guard.py` no longer treats deleting a remote branch from main as a direct push to main (2 new tests, 22 pass).
+
+### Ideas
+- (none)
+
+### Decisions / Choices Made
+- The Halcyon finance dashboard stays private; it is shown through its portfolio write-up, not open-sourced.
+
+### Next
+- (none: everything fixable shipped this session)
+
+### Lean Retro
+- **Worked:** each portfolio change went out as its own small PR, merged only after "Workers Builds" passed, then checked live with a cache-busting fetch.
+- **Didn't:** card copy first read like a forum post (root cause: drafts described activity instead of value plus proof, and no rule enforced it); one `gh pr create` hit the work account (root cause: the zshrc gh wrapper does not load in tool shells, and the memory still named the old account).
+- **Going forward:** voice rules now enforce value-then-proof card copy and Title Case portfolio labels; the gh memory names makships and requires the `GH_TOKEN` prefix.
+
+### Codify
+| Correction / incident | Root cause | Target | Applied? |
+|---|---|---|---|
+| Card copy sounded forum-like; outcomes were process metrics | no copy rule for portfolio cards | voice rule `portfolio-card-value-then-proof` | yes |
+| "Definitions too basic"; claim delivered scope generously | no rule for career-accomplishment framing | voice rule `career-claims-delivered-scope` | yes |
+| Nav and labels should be Title Case | portfolio label casing unstated | voice rule `portfolio-labels-title-case` | yes |
+| `gh pr create` hit the work account | memory stale after the rename; wrapper absent in tool shells | memory `project_gh_credential_helper_chain` | yes |
+| Remote branch delete on main blocked as a direct push | the push regex matched every push | hook: git-branch-drift-guard (+2 tests) | yes |
+| PR 48 merged before its check registered | merged while no checks were listed yet | wait-for-check loop used for #49 to #52 | yes |
+
+---
+
 ## Lean Wrap — 2026-12-13 (spec-first notes)
 
 ### Shipped
