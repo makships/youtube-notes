@@ -39,11 +39,14 @@ youtube-notes/
 git clone https://github.com/mkcd36/youtube-notes.git
 cd youtube-notes
 python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-pip install -r requirements-dev.txt
+pip install -e .                    # installs the yt-notes command
+pip install -r requirements-dev.txt # only to run the tests
 
-# Set your LLM key (Fuel iX by default; see "Use your own LLM")
-export FUELIX_API_KEY=your_key_here
+# Point it at your LLM (see "Use your own LLM" below for the full list)
+export LLM_BASE_URL=https://openrouter.ai/api/v1
+export LLM_API_KEY=your_key_here
+export LLM_MODEL_HAIKU=anthropic/claude-haiku-4.5
+export LLM_MODEL_SONNET=anthropic/claude-sonnet-4.5
 
 # Run tests
 python -m pytest -q
@@ -60,8 +63,8 @@ yt-notes batch urls.txt
 # Check status of a batch job
 yt-notes status <job-id>
 
-# Re-derive notes with a different recipe
-yt-notes rederive <video-id> --recipe flashcards
+# Re-derive an existing note (fetches the transcript again; YouTube only)
+yt-notes rederive <video-id> --recipe transcript
 
 # Re-tag notes with updated taxonomy
 yt-notes retag

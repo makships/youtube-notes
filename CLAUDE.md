@@ -63,7 +63,7 @@ These are load-bearing principles — one-way doors that the project explicitly 
 - **TDD by default** — write a failing test first for any behavior change. Tests live in `tests/`, mirror `scripts/` structure.
 - **Lint + format:** `ruff check .` before commit; `ruff format .` for formatting (Black-compatible).
 - **Cost-anchored design** — for any feature that calls an LLM, compute baseline cost-per-video before locking; recompute on model upgrades. Anchored baseline: ~$0.025-0.033 per 1hr video (Haiku notes); ~$0.39 per Drive video (Whisper dominates).
-- **Recipes-as-data**: derivations live in `recipes/*.md` files. Adding a new derivation = drop in a file, not a code change.
+- **Recipes-as-data**: derivations live in `recipes/*.md` files. A new recipe file gives free-form markdown through the generic runner. The `notes` recipe is special-cased: its prompt returns the JSON notes spec and code renders every output (`scripts/notes_spec/`).
 - **Prompt caching is an invariant** (not an optimization). Every Fuel iX call sends the transcript with `cache_control: ephemeral` so multi-recipe and re-derivation runs pay ~10% per subsequent call.
 - **Commit messages:** imperative mood, scoped (`<module>: <change>`). Reference test coverage when adding behavior.
 - **Branch workflow:** feature branches off `main`, PR and merge.
