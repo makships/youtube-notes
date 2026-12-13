@@ -30,7 +30,7 @@ Chronological record of meaningful work sessions on this project. Appended by th
 ### Live run (3 videos, Haiku)
 - First run: 2 of 3 failed. One reply had a table row with 4 cells for 3 columns; one was invalid JSON. The retry re-sent the identical request, so it failed the same way.
 - Fixes: rows are repaired (padded, extra cells folded into the last column); the retry sends the bad reply back with the error named, keeping the cached transcript prefix.
-- Re-run: 3 of 3 passed. Deepvue tutorial: 7 stages, 1,556 words (was 2,757), $0.053, 7-page PDF. Review and talk videos: 3-4 concept sections, 2-3 page PDFs.
+- Re-run: 3 of 3 passed. Deepvue tutorial: 7 stages, 1,556 words (was 2,757), about $0.16 on a first run (the logged $0.053 was a warm-cache repeat; estimated from model-pricing.yaml), 7-page PDF. Review and talk videos: 3-4 concept sections, 2-3 page PDFs.
 
 ### Review fixes
 - Headings and diagram labels are plain text (inline markdown broke section wrapping and card anchors).
