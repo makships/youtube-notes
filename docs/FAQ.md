@@ -20,6 +20,7 @@ source .venv/bin/activate
 ```bash
 .venv/bin/pip install -r requirements-dev.txt
 ```
+*`requirements-dev.txt` starts with `-e .`, so this also installs the package and the `yt-notes` command (a plain `pip install -e .` does the same without the dev tools). `yt-notes <cmd>` is equivalent to `.venv/bin/python -m scripts.cli <cmd>` in every recipe below.*
 
 ### How do I load the Fuel iX API key for an interactive shell?
 ```bash

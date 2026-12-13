@@ -87,7 +87,7 @@ Full decision log lives in `~/.claude/plans/youtube-notes-design.md` (56 decisio
 - `recipes/notes.md` — locked recipe file (extracted from probe)
 - `recipes/_taxonomy.md` — locked taxonomy (already created)
 
-**Phase 3 — Drive ingestion + playlist + parallel workers** ✅ 2026-05-21 — `DriveFileSource`, `DriveFolderSource` working end-to-end via yt-dlp; `yt-notes playlist <url>` with bounded thread-pool workers and resumable progress.
+**Phase 3 — Drive ingestion + playlist + parallel workers** ✅ 2026-05-21 — `DriveFileSource`, `DriveFolderSource` working end-to-end via yt-dlp (moved to rclone 2026-08-10, after Workspace policy blocked yt-dlp's playback endpoint); `yt-notes playlist <url>` with bounded thread-pool workers and resumable progress.
 
 **Phase 4 — Local FastAPI UI** ✅ 2026-05-18 — `localhost:8080` web wrapper with YouTube/Drive tabs + recipe checkboxes + progress panel.
 
