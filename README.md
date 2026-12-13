@@ -36,7 +36,7 @@ youtube-notes/
 
 ```bash
 # Clone and install
-git clone https://github.com/mkcd36/youtube-notes.git
+git clone https://github.com/makships/youtube-notes.git
 cd youtube-notes
 python -m venv .venv && source .venv/bin/activate
 pip install -e .                    # installs the yt-notes command

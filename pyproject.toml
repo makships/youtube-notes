@@ -5,7 +5,7 @@ description = "Turns YouTube and Google Drive videos into table-first study note
 keywords = ["youtube", "transcripts", "note-taking", "summarization", "llm", "obsidian", "pdf", "openai-compatible"]
 readme = "README.md"
 license = {text = "MIT"}
-authors = [{name = "mkcd36"}]
+authors = [{name = "makships"}]
 requires-python = ">=3.12"
 dependencies = [
     "youtube-transcript-api>=0.6.2",
