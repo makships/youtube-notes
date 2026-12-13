@@ -749,7 +749,7 @@ yt-notes local "/Users/you/Downloads/recording.mp4"</pre>
           <tr><td>notes.md</td><td>Markdown + YAML frontmatter</td><td>AI-generated structured notes (source of truth)</td></tr>
           <tr><td>notes.html</td><td>HTML</td><td>Rendered notes, viewable in-browser via View button</td></tr>
           <tr><td>transcript.md</td><td>Markdown + YAML frontmatter</td><td>Raw YouTube transcript with [mm:ss] timestamps</td></tr>
-          <tr><td>screenshots.md</td><td>Markdown</td><td>Manual screenshot log from the Hammerspoon Cmd+1 capture (optional; only present if you captured frames). Capture tool lives in the separate <a href="https://github.com/mkcd36/youtube-screenshots" target="_blank">youtube-screenshots</a> repo.</td></tr>
+          <tr><td>screenshots.md</td><td>Markdown</td><td>Manual screenshot log from the Hammerspoon Cmd+1 capture (optional; only present if you captured frames). Capture tool lives in the separate <a href="https://github.com/makships/youtube-screenshots" target="_blank">youtube-screenshots</a> repo.</td></tr>
           <tr><td>assets/</td><td>Folder of PNGs</td><td>Screenshot images embedded by screenshots.md, named <code>&lt;mmm&gt;m&lt;ss&gt;s.png</code> by video timestamp</td></tr>
         </tbody>
       </table>

@@ -195,7 +195,7 @@ G5 (ce-review on the PR #15 diff — 5 personas, 4 defects fixed, 3 findings rej
 
 ## 2026-05-21 — Cross-tool handoff substrate + Phase 3 Drive ingestion shipped
 
-**Phase 3 shipped:** [PR #2](https://github.com/mkcd36/youtube-notes/pull/2) → merge `53984a5` (11 files, +1,355/-8, 302 tests passing baseline)
+**Phase 3 shipped:** [PR #2](https://github.com/makships/youtube-notes-archive/pull/2) → merge `53984a5` (11 files, +1,355/-8, 302 tests passing baseline)
 **Substrate shipped:** this commit (AGENTS.md, docs/HANDOFF.md, .github/pull_request_template.md, .cursor/rules/*)
 **Gates fired:** G7 (this entry) · 3-lens document review on `_reference/claude-cursor-handoff/PROPOSAL.md` (feasibility + scope-guardian + adversarial) — caught the brownfield collision below · G5 skipped on Phase 3 (pre-existing work shipped as one coherent unit)
 
@@ -206,7 +206,7 @@ G5 (ce-review on the PR #15 diff — 5 personas, 4 defects fixed, 3 findings rej
 - HANDOFF.md drafted for the pilot's first slice: **Phase-3.5 `drive-folder` CLI subcommand**
 
 **Done this session:**
-1. ✅ Phase 3 work shipped as [PR #2](https://github.com/mkcd36/youtube-notes/pull/2) (merge `53984a5`). On inspection, scope A grew from initial 7 files to 11: `scripts/fuelix.py` + `tests/test_fuelix.py` (Whisper `transcribe()` method that `drive_transcript.py` depends on) + `tests/test_cli.py` (tests the new `drive` command) + `requirements-dev.txt` (Drive deps) were correctly identified as scope A on deeper inspection
+1. ✅ Phase 3 work shipped as [PR #2](https://github.com/makships/youtube-notes-archive/pull/2) (merge `53984a5`). On inspection, scope A grew from initial 7 files to 11: `scripts/fuelix.py` + `tests/test_fuelix.py` (Whisper `transcribe()` method that `drive_transcript.py` depends on) + `tests/test_cli.py` (tests the new `drive` command) + `requirements-dev.txt` (Drive deps) were correctly identified as scope A on deeper inspection
 2. ✅ Cursor substrate shipped in this commit: `AGENTS.md`, `docs/HANDOFF.md`, `.github/pull_request_template.md`, `.cursor/rules/{verification-before-completion,systematic-debugging}.mdc`
 
 **Open items (pre-pilot, in order):**
