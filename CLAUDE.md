@@ -67,6 +67,7 @@ These are load-bearing principles — one-way doors that the project explicitly 
 - **Prompt caching is an invariant** (not an optimization). Every Fuel iX call sends the transcript with `cache_control: ephemeral` so multi-recipe and re-derivation runs pay ~10% per subsequent call.
 - **Commit messages:** imperative mood, scoped (`<module>: <change>`). Reference test coverage when adding behavior.
 - **Branch workflow:** feature branches off `main`, PR and merge.
+- **Remotes (2026-12-13):** `origin` is the public repo `mkcd36/youtube-notes`, started from one clean snapshot commit. `legacy` is the private, archived `mkcd36/youtube-notes-archive`, which holds the full pre-public history and PRs 1-26. Commits use the GitHub no-reply email; never add a personal email, name or real video ID to tracked files.
 - **Never commit:** `.env`, OAuth tokens, API keys, real video URLs/transcripts, Google service-account JSON, contents of `probe-outputs/` (gitignored).
 
 ## Security Rules
