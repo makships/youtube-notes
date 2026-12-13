@@ -1,0 +1,1 @@
+/Users/ahmedmohammed/.claude/plans/youtube-notes-design.md

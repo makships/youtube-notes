@@ -1,0 +1,30 @@
+# Model pricing, USD per million tokens, keyed by concrete model ID.
+# Source: Anthropic first-party list prices (claude-api reference cached 2026-11-03).
+# cache_create = 1.25x input. Fuel iX billing may differ: verify against a Fuel iX invoice.
+# long_context (optional): rates that apply when prompt_tokens > threshold_prompt_tokens.
+claude-haiku-4-5-20251001:
+  input: 1.00
+  output: 4.00
+  cache_read: 0.10
+  cache_create: 1.25
+claude-sonnet-4-6:
+  input: 3.00
+  output: 15.00
+  cache_read: 0.30
+  cache_create: 3.75
+claude-haiku-5-5:
+  input: 0.10
+  output: 0.50
+  cache_read: 0.01
+  cache_create: 0.125
+  long_context:
+    threshold_prompt_tokens: 100000
+    input: 0.50
+    output: 2.50
+    cache_read: 0.05
+    cache_create: 0.625
+claude-sonnet-5-5:
+  input: 2.00
+  output: 10.00
+  cache_read: 0.10
+  cache_create: 2.50

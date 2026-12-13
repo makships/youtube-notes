@@ -1,0 +1,72 @@
+# Secrets + credentials
+.env
+.env.local
+.env.*
+*.pem
+*.key
+credentials.json
+token.json
+client_secret*.json
+service-account*.json
+stored-accounts.json
+
+# State files (runtime, not code)
+*.state.json
+.cache/
+output/
+notes-out/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude Code local settings and worktree artifacts (user-specific)
+.claude/
+
+# Design scratch (not codebase)
+mockup.html
+
+# Logs
+*.log
+logs/
+
+# Real data — fixtures must be synthetic
+fixtures/real/
+fixtures/*.private.*
+fixtures/transcripts/
+
+# Downloaded videos / audio (large, never commit)
+*.mp4
+*.mp3
+*.m4a
+*.wav
+*.webm
+*.opus
+
+# Scratch
+tmp/
+scratch/
+
+# Probe outputs (real video transcripts + generated artifacts — not for version control)
+probe-outputs/
+
+# Runtime state (resumable job progress — not code)
+_state/

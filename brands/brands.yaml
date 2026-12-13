@@ -1,0 +1,14 @@
+# Brand registry: correct product spellings.
+#
+# The notes pipeline replaces every alias (and any other casing of `name`) in the
+# extracted notes with `name` (case-insensitive, whole words; web addresses such as
+# beta.deepvue.com are left alone). An entry applies when any `match` term appears in
+# the video title, channel or extracted title.
+# Logos are not stored here: every note shows its YouTube channel avatar.
+#
+# Add a product = add an entry here. No code change.
+
+deepvue:
+  name: Deepvue          # no capital V
+  aliases: [DeepVue, Deep Vue, DEEPVUE, Deepview]   # not "Deep View": it is ordinary English
+  match: [deepvue, deep vue]

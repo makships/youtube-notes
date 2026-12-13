@@ -1,0 +1,73 @@
+[project]
+name = "youtube-notes"
+version = "0.1.0"
+description = "Turns YouTube and Google Drive videos into table-first study notes, a process diagram and a PDF, using any OpenAI-compatible LLM"
+keywords = ["youtube", "transcripts", "note-taking", "summarization", "llm", "obsidian", "pdf", "openai-compatible"]
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "mkcd36"}]
+requires-python = ">=3.12"
+dependencies = [
+    "youtube-transcript-api>=0.6.2",
+    "yt-dlp>=2024.5.0",
+    "httpx>=0.27.0",
+    "mistune>=3.0.0",
+    "fastapi>=0.110.0",
+    "uvicorn>=0.29.0",
+    "python-frontmatter>=1.1.0",
+    "typer>=0.12.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+    "ruff>=0.4.0",
+    "pyright>=1.1.370",
+    "pre-commit>=3.7.0",
+    "respx>=0.21.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+exclude = [".git", ".venv", "__pycache__", ".pytest_cache", ".ruff_cache"]
+
+[tool.ruff.lint]
+select = [
+    "E",      # pycodestyle errors
+    "W",      # pycodestyle warnings
+    "F",      # Pyflakes
+    "I",      # isort
+    "B",      # flake8-bugbear
+    "UP",     # pyupgrade
+    "C4",     # flake8-comprehensions
+    "ARG",    # flake8-unused-arguments
+    "SIM",    # flake8-simplify
+]
+ignore = [
+    "E501",   # line too long (ruff format handles this)
+]
+
+[tool.ruff.lint.per-file-ignores]
+# Test mock stubs intentionally accept unused positional/keyword args
+# (e.g. `fake_run(cmd, *args, **kwargs)`, `def fetch(self, *args, **kwargs)`)
+# to match the signature of the real function being monkeypatched.
+"tests/*" = ["ARG001", "ARG002", "ARG005"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["scripts"]
+
+[tool.pyright]
+pythonVersion = "3.12"
+typeCheckingMode = "standard"
+exclude = [".venv", "__pycache__", ".pytest_cache"]
+reportMissingImports = true
+reportUnusedImport = true
+reportUnusedVariable = true
+reportUnusedFunction = true

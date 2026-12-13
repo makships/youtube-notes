@@ -1,0 +1,54 @@
+{
+  "title": "Acme Notes: A Weekly Review System",
+  "video_type": "tutorial",
+  "summary": "A walkthrough of Acme Notes for knowledge workers. Each feature builds one piece of a weekly review that runs from a single template.",
+  "topic": "productivity",
+  "tags": ["acme-notes", "weekly-review", "templates"],
+  "objective": {
+    "heading": "Objective: Run a Weekly Review From One Template",
+    "outcome": "A **weekly review** you can start in one click",
+    "includes": {"kind": "set", "lead": "", "items": ["Inbox capture", "project board", "review template"]},
+    "done_when": "A **recurring reminder** opens the template every Friday"
+  },
+  "stages": [
+    {
+      "n": 1,
+      "name": "Capture Everything",
+      "area": "Inbox",
+      "gives": "one inbox that collects every note",
+      "next_label": "inbox feeds the project board",
+      "feeds_final": "feeds triage step",
+      "steps": [
+        {"action": "Open the inbox", "where": "Sidebar > Inbox", "where_is_path": true, "detail": "Every new note lands here by default", "ts": "01:10", "card": true},
+        {"action": "Install the web clipper", "where": "Settings > Extensions > Clipper", "where_is_path": true, "detail": {"kind": "set", "lead": "Works in", "items": ["Chrome", "Safari", "Firefox"]}, "ts": "02:45", "card": true},
+        {"action": "Choose a capture method", "where": "Inbox toolbar", "where_is_path": false, "detail": {"kind": "breakdown", "lead": "capture methods", "items": [{"label": "Quick note", "detail": "Typed thoughts, **one shortcut**"}, {"label": "Email forward", "detail": "Receipts and newsletters"}, {"label": "Voice memo", "detail": "*Transcribed only on paid plans*"}]}, "ts": "04:02", "card": false}
+      ],
+      "tables": []
+    },
+    {
+      "n": 2,
+      "name": "Organise Projects",
+      "area": "Board",
+      "gives": "a board of active projects",
+      "next_label": "board sets what the review checks",
+      "feeds_final": "feeds project step",
+      "steps": [
+        {"action": "Create a board", "where": "Boards > New board", "where_is_path": true, "detail": "Use the **Projects** preset", "ts": "07:30", "card": true},
+        {"action": "Set the columns", "where": "Board settings", "where_is_path": false, "detail": {"kind": "sequence", "lead": "", "items": ["Next", "Doing", "Waiting", "Done"]}, "ts": "08:15", "card": true}
+      ],
+      "tables": [
+        {"columns": ["View", "Shows", "Use it when"], "rows": [
+          {"cells": ["Board", "Cards by status", "Daily work"], "ts": "09:40"},
+          {"cells": ["Timeline", "Projects by due date", "*Only with due dates set*"], "ts": "10:05"}
+        ]}
+      ]
+    }
+  ],
+  "sections": [],
+  "more": [
+    {"columns": ["Feature", "Where", "What it does"], "rows": [
+      {"cells": ["AI summary", "`Note menu > Summarise`", "Condenses a long note into **three bullets**"], "ts": "61:20"}
+    ]}
+  ],
+  "footer": "Each Friday the reminder opens the template, so the review keeps running without setup."
+}

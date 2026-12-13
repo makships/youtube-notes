@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 935" width="1160" height="935" font-family="Roboto, 'Helvetica Neue', Helvetica, Arial, sans-serif" role="img" aria-label="Architecture of a tool that turns videos into study notes. A command-line tool and a local web page both start a run. A source list turns a link, playlist, batch file or Drive link into videos and skips those already finished, using saved per-video state. A YouTube route fetches published captions, and a file route downloads a Drive file with rclone, extracts audio with ffmpeg and transcribes it. The recipe runner sends the transcript to a model gateway, which returns the notes text, and checks a cost cap first. A tag check holds topics to a fixed list, and a renderer builds a styled HTML page. Notes land in one folder per video. A staging copy and index are mirrored to a Google Drive folder with rclone.">
+<defs>
+  <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#80868b"/></marker>
+  <filter id="lift" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1" stdDeviation="1.2" flood-color="#3c4043" flood-opacity="0.12"/></filter>
+</defs>
+<rect width="1160" height="935" fill="#ffffff"/>
+<rect x="600" y="44" width="250" height="176" rx="12" fill="#f1f3f4" stroke="#e3e5e8"/>
+<text x="618" y="72" font-size="16" font-weight="700" fill="#202124">Video files</text>
+<text x="618" y="92" font-size="13" fill="#5f6368">Google Drive or the disk</text>
+<rect x="890" y="44" width="250" height="176" rx="12" fill="#f1f3f4" stroke="#e3e5e8"/>
+<text x="908" y="72" font-size="16" font-weight="700" fill="#202124">Outside service</text>
+<text x="908" y="92" font-size="13" fill="#5f6368">model gateway</text>
+<rect x="20" y="240" width="250" height="270" rx="12" fill="#f1f3f4" stroke="#e3e5e8"/>
+<text x="38" y="268" font-size="16" font-weight="700" fill="#202124">Entry points</text>
+<text x="38" y="288" font-size="13" fill="#5f6368">on the laptop</text>
+<rect x="310" y="240" width="250" height="370" rx="12" fill="#f1f3f4" stroke="#e3e5e8"/>
+<text x="328" y="268" font-size="16" font-weight="700" fill="#202124">Plan the run</text>
+<text x="328" y="288" font-size="13" fill="#5f6368">on the laptop</text>
+<rect x="600" y="240" width="250" height="290" rx="12" fill="#f1f3f4" stroke="#e3e5e8"/>
+<text x="618" y="268" font-size="16" font-weight="700" fill="#202124">Get a transcript</text>
+<text x="618" y="288" font-size="13" fill="#5f6368">on the laptop</text>
+<rect x="890" y="240" width="250" height="400" rx="12" fill="#f1f3f4" stroke="#e3e5e8"/>
+<text x="908" y="268" font-size="16" font-weight="700" fill="#202124">Write the notes</text>
+<text x="908" y="288" font-size="13" fill="#5f6368">on the laptop</text>
+<rect x="600" y="560" width="250" height="150" rx="12" fill="#f1f3f4" stroke="#e3e5e8"/>
+<text x="618" y="588" font-size="16" font-weight="700" fill="#202124">Outside service</text>
+<text x="618" y="608" font-size="13" fill="#5f6368">video site</text>
+<rect x="20" y="745" width="830" height="170" rx="12" fill="#f1f3f4" stroke="#e3e5e8"/>
+<text x="38" y="773" font-size="16" font-weight="700" fill="#202124">Saved on the laptop</text>
+<text x="38" y="793" font-size="13" fill="#5f6368">local files are the record</text>
+<rect x="890" y="745" width="250" height="170" rx="12" fill="#f1f3f4" stroke="#e3e5e8"/>
+<text x="908" y="773" font-size="16" font-weight="700" fill="#202124">Outside service</text>
+<text x="908" y="793" font-size="13" fill="#5f6368">Google Drive</text>
+<rect x="20" y="44" width="250" height="188" rx="12" fill="#f1f3f4" stroke="#e3e5e8"/>
+<text x="38" y="72" font-size="16" font-weight="700" fill="#202124">Key</text>
+<rect x="612" y="120" width="226" height="80" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="626" y="136" width="26" height="26" viewBox="0 0 24 24"><path d="M3.5 6h17l-2 14.5h-13z" fill="#FAAE40"/><rect x="2.5" y="3.5" width="19" height="4" rx="1" fill="#F38020"/><path d="M9 11.5h6" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>
+<text x="664" y="153" font-size="15" font-weight="700" fill="#202124">Video file</text>
+<text x="664" y="174" font-size="13" fill="#5f6368">on Drive, or on the</text>
+<text x="664" y="192" font-size="13" fill="#5f6368">laptop disk</text>
+<rect x="902" y="120" width="226" height="80" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<image x="916" y="136" width="26" height="26" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjRDk3NzU3IiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJtNC43MTQ0IDE1Ljk1NTUgNC43MTc0LTIuNjQ3MS4wNzktLjIzMDctLjA3OS0uMTI3NWgtLjIzMDdsLS43ODkzLS4wNDg2LTIuNjk1Ni0uMDcyOS0yLjMzNzUtLjA5NzEtMi4yNjQ2LS4xMjE0LS41NzA3LS4xMjE1LS41MzQzLS43MDQyLjA1NDYtLjM1MjIuNDc5Ny0uMzIxOC42ODYuMDYwOCAxLjUxNzkuMTAzMiAyLjI3NjcuMTU3OCAxLjY1MTQuMDk3MiAyLjQ0NjguMjU1aC4zODg2bC4wNTQ2LS4xNTc5LS4xMzM2LS4wOTcxLS4xMDMyLS4wOTcyTDYuOTczIDkuODM1NmwtMi41NS0xLjY4NzktMS4zMzU2LS45NzE0LS43MjI1LS40OTE4LS4zNjQzLS40NjE0LS4xNTc4LTEuMDA3OC42NTU3LS43MjI1Ljg4MDMuMDYwNy4yMjQ2LjA2MDcuODkyNS42ODYgMS45MDY0IDEuNDc1NCAyLjQ4OTMgMS44MzM2LjM2NDMuMzAzNS4xNDU3LS4xMDMyLjAxODItLjA3MjgtLjE2NC0uMjczMy0xLjM1MzktMi40NDY3LTEuNDQ1LTIuNDg5My0uNjQzNS0xLjAzMi0uMTctLjYxOTRjLS4wNjA3LS4yNTUtLjEwMzItLjQ2NzQtLjEwMzItLjcyODVMNi4yODcuMTMzNSA2LjY5OTcgMGwuOTk1Ny4xMzM2LjQxOS4zNjQyLjYxOTIgMS40MTQ3IDEuMDAxOCAyLjIyODIgMS41NTQzIDMuMDI5Ni40NTUzLjg5ODUuMjQyOS44MzE4LjA5MS4yNTVoLjE1Nzl2LS4xNDU3bC4xMjc1LTEuNzA2LjIzNjgtMi4wOTQ3LjIzMDctMi42OTU3LjA3ODktLjc1ODkuMzc2NC0uOTEwNy43NDY4LS40OTE4LjU4MjguMjc5My40Nzk3LjY4Ni0uMDY2OC40NDMzLS4yODUzIDEuODUxNy0uNTU4NiAyLjkwMjEtLjM2NDMgMS45NDI5aC4yMTI1bC4yNDI5LS4yNDI5Ljk4MzUtMS4zMDUzIDEuNjUxNC0yLjA2NDMuNzI4Ni0uODE5Ni44NS0uOTA0Ni41NDY0LS40MzExaDEuMDMyMWwuNzU5IDEuMTI5My0uMzQgMS4xNjU3LTEuMDYyNSAxLjM0NzgtLjg4MDQgMS4xNDE0LTEuMjYyOCAxLjctLjc4OTMgMS4zNi4wNzI5LjEwOTMuMTg4Mi0uMDE4MyAyLjg1MzUtLjYwNyAxLjU0MjEtLjI3OTQgMS44Mzk2LS4zMTU3LjgzMTguMzg4Ni4wOTEuMzk0Ni0uMzI3OC44MDc1LTEuOTY3LjQ4NTctMi4zMDcyLjQ2MTQtMy40MzY0LjgxMzYtLjA0MjUuMDMwNC4wNDg2LjA2MDcgMS41NDgyLjE0NTcuNjYxOC4wMzY0aDEuNjIxbDMuMDE3NS4yMjQ3Ljc4OTIuNTIyLjQ3MzYuNjM3Ni0uMDc5LjQ4NTctMS4yMTQyLjYxOTMtMS42MzkzLS4zODg2LTMuODI1LS45MTA3LTEuMzExMy0uMzI3OWgtLjE4MjJ2LjEwOTNsMS4wOTI5IDEuMDY4NiAyLjAwMzUgMS44MDkyIDIuNTA3NSAyLjMzMTQuMTI3NS41NzY4LS4zMjE4LjQ1NTQtLjM0LS4wNDg2LTIuMjAzOS0xLjY1NzUtLjg1LS43NDY4LTEuOTI0Ni0xLjYyMWgtLjEyNzV2LjE3bC40NDMyLjY0OTYgMi4zNDM2IDMuNTIxNC4xMjE0IDEuMDgwNy0uMTcuMzUyMS0uNjA3MS4yMTI1LS42Njc5LS4xMjE0LTEuMzcyMS0xLjkyNDZMMTQuMzggMTcuOTU5bC0xLjE0MTQtMS45NDI4LS4xMzk3LjA3OS0uNjc0IDcuMjU1Mi0uMzE1Ni4zNzAzLS43Mjg2LjI3OTMtLjYwNzEtLjQ2MTQtLjMyMTgtLjc0NjguMzIxOC0xLjQ3NTMuMzg4Ni0xLjkyNDYuMzE1Ny0xLjUzLjI4NTMtMS45MDA0LjE3LS42MzE0LS4wMTIxLS4wNDI1LS4xMzk3LjAxODItMS40MzI4IDEuOTY3Mi0yLjE3OTYgMi45NDQ2LTEuNzI0MyAxLjg0NTYtLjQxMjguMTY0LS43MTY0LS4zNzA0LjA2NjctLjY2MTguNDAwOC0uNTg4OSAyLjM4Ni0zLjAzNTcgMS40Mzg5LTEuODgyLjkyOS0xLjA4NjgtLjAwNjItLjE1NzloLS4wNTQ2bC02LjMzODUgNC4xMTY0LTEuMTI5My4xNDU3LS40ODU3LS40NTU0LjA2MDgtLjc0NjcuMjMwNy0uMjQyOSAxLjkwNjQtMS4zMTE0WiIvPjwvc3ZnPg=="/>
+<text x="954" y="153" font-size="15" font-weight="700" fill="#202124">Model gateway</text>
+<text x="954" y="174" font-size="13" fill="#5f6368">Claude Haiku or Sonnet,</text>
+<text x="954" y="192" font-size="13" fill="#5f6368">and speech-to-text</text>
+<rect x="32" y="300" width="226" height="80" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<image x="46" y="316" width="26" height="26" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMzc3NkFCIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTEuODU4IDBjLS45NzguMDA1LTEuOTEzLjA4OC0yLjczNi4yMzRDNi43LjY2MiA2LjI2IDEuNTU4IDYuMjYgMy4yMXYyLjE4Mmg1LjcyNXYuNzI3SDQuMTExYy0xLjY2NCAwLTMuMTIxIDEtMy41NzcgMi45MDMtLjUyNiAyLjE4MS0uNTQ5IDMuNTQyIDAgNS44Mi40MDcgMS42OTQgMS4zNzkgMi45MDIgMy4wNDMgMi45MDJoMS45Njl2LTIuNjE2YzAtMS44OSAxLjYzNS0zLjU1NyAzLjU3Ni0zLjU1N2g1LjcyYzEuNTkxIDAgMi44NjItMS4zMSAyLjg2Mi0yLjkxdi01LjQ1YzAtMS41NTMtMS4zMDktMi43MTgtMi44NjMtMi45NzdBMTggMTggMCAwIDAgMTEuODU4IDBNOC43NjIgMS43NTVjLjU5MSAwIDEuMDc0LjQ5MSAxLjA3NCAxLjA5NSAwIC42MDEtLjQ4MyAxLjA4Ny0xLjA3NCAxLjA4N0ExLjA4IDEuMDggMCAwIDEgNy42ODggMi44NWMwLS42MDQuNDgtMS4wOTUgMS4wNzQtMS4wOTVtOS42NTYgNC4zNjR2Mi41NDNjMCAxLjk3MS0xLjY3MSAzLjYzLTMuNTc3IDMuNjNIOS4xMjJjLTEuNTY2IDAtMi44NjIgMS4zNC0yLjg2MiAyLjkxdjUuNDUyYzAgMS41NTEgMS4zNDkgMi40NjQgMi44NjIgMi45MSAxLjgxMy41MzIgMy41NS42MjggNS43MiAwIDEuNDQtLjQxOCAyLjg2Mi0xLjI1OCAyLjg2Mi0yLjkxVjE4LjQ3aC01LjcxOXYtLjcyN2g4LjU4MmMxLjY2NCAwIDIuMjg0LTEuMTYgMi44NjItMi45MDMuNTk4LTEuNzkzLjU3My0zLjUxOCAwLTUuODE5LS40MS0xLjY1Ni0xLjE5Ni0yLjkwMy0yLjg2Mi0yLjkwM3ptLTMuMjE2IDEzLjgwN2ExLjA4IDEuMDggMCAwIDEgMS4wNzQgMS4wODhjMCAuNjA0LS40OCAxLjA5NC0xLjA3NCAxLjA5NC0uNTkyIDAtMS4wNzUtLjQ5LTEuMDc1LTEuMDk0IDAtLjYwMS40ODMtMS4wODggMS4wNzUtMS4wODgiLz48L3N2Zz4="/>
+<text x="84" y="333" font-size="15" font-weight="700" fill="#202124">yt-notes CLI</text>
+<text x="84" y="354" font-size="13" fill="#5f6368">video, playlist, batch,</text>
+<text x="84" y="372" font-size="13" fill="#5f6368">re-derive, sync</text>
+<rect x="32" y="410" width="226" height="80" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<image x="46" y="426" width="26" height="26" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMDA5Njg4IiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTIgLjAzODdDNS4zNzI5LjAzODQuMDAwMyA1LjM5MzEgMCAxMS45OTg4Yy0uMDAxIDYuNjA2NiA1LjM3MiAxMS45NjI4IDEyIDExLjk2MjUgNi42MjguMDAwMyAxMi4wMDEtNS4zNTU5IDEyLTExLjk2MjUtLjAwMDMtNi42MDU3LTUuMzcyOS0xMS45NjA0LTEyLTExLjk2bS0uODI5IDUuNDE1M2g3LjU1bC03LjU4MDUgNS4zMjg0aDUuMTgyOEw1LjI3OSAxOC41NDM2cTIuOTQ2Ni02LjU0NDQgNS44OTItMTMuMDg5NiIvPjwvc3ZnPgo="/>
+<text x="84" y="443" font-size="15" font-weight="700" fill="#202124">Local web page</text>
+<text x="84" y="464" font-size="13" fill="#5f6368">runs the same pipeline</text>
+<text x="84" y="482" font-size="13" fill="#5f6368">with progress and cost</text>
+<rect x="322" y="346" width="226" height="98" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="336" y="362" width="26" height="26" viewBox="0 0 24 24"><circle cx="5" cy="6" r="1.8" fill="#4285F4"/><circle cx="5" cy="12" r="1.8" fill="#34A853"/><circle cx="5" cy="18" r="1.8" fill="#FBBC04"/><path d="M9 6h11M9 12h11M9 18h7" stroke="#669DF6" stroke-width="2.4" stroke-linecap="round"/></svg>
+<text x="374" y="379" font-size="15" font-weight="700" fill="#202124">Source list</text>
+<text x="374" y="400" font-size="13" fill="#5f6368">link, playlist, batch</text>
+<text x="374" y="418" font-size="13" fill="#5f6368">file or Drive link</text>
+<text x="374" y="436" font-size="13" fill="#5f6368">become videos</text>
+<rect x="322" y="510" width="226" height="80" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<image x="336" y="526" width="26" height="26" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMWExYTFhIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTIuMDQzIDIzLjk2OGMuNDc5LS4wMDQuOTUzLS4wMjkgMS40MjYtLjA5NGExMS44MDUgMTEuODA1IDAgMDAzLjE0Ni0uODYzIDEyLjQwNCAxMi40MDQgMCAwMDMuNzkzLTIuNTQyIDExLjk3NyAxMS45NzcgMCAwMDIuNDQtMy40MjcgMTEuNzk0IDExLjc5NCAwIDAwMS4wMi0zLjQ3NmMuMTQ5LTEuMTYuMTM1LTIuMzQ2LS4wNDUtMy40OTlhMTEuOTYgMTEuOTYgMCAwMC0uNzkzLTIuNzg4IDExLjE5NyAxMS4xOTcgMCAwMC0uODU0LTEuNjE3Yy0xLjE2OC0xLjgzNy0yLjg2MS0zLjMxNC00LjgxLTQuM2ExMi44MzUgMTIuODM1IDAgMDAtMi4xNzItLjg3aC0uMDA1Yy4xMTkuMDYzLjI0LjEzMi4zNDUuMjAxLjEyLjA3NC4yMzkuMTQ2LjM1MS4yMjVhOC45MyA4LjkzIDAgMDExLjU1OSAxLjMzYzEuMDYzIDEuMTQ1IDEuNzk3IDIuNTQ4IDIuMjE4IDQuMDQxLjI4NC45ODIuNDM0IDEuOTk4LjQ5NSAzLjAxNy4wNDQuNzQzLjA0NCAxLjQ5MS0uMDQ3IDIuMjI5LS4xNDkgMS4yNy0uNTU0IDIuNTEtMS4yMjggMy41OTZhNy40NzUgNy40NzUgMCAwMS0xLjkwMyAyLjA4NGMtMS4yNDQuOTI4LTIuODc3IDEuNDgyLTQuNDM2IDEuMTE0YTMuOTE2IDMuOTE2IDAgMDEtLjc0OC0uMjU4IDQuNjkyIDQuNjkyIDAgMDEtLjc3OS0uNDUgNi4wOCA2LjA4IDAgMDEtMS4yNDQtMS4xMDUgNi41MDcgNi41MDcgMCAwMS0xLjA0OS0xLjc0NyA3LjM2NiA3LjM2NiAwIDAxLS40OTQtMi41NGMtLjAzLTEuMjczLjIyNS0yLjU1My44NTQtMy42N2E2LjQzIDYuNDMgMCAwMTEuNjYzLTEuOTE4Yy4yMjUtLjE3OC40NjQtLjMzMy43MDQtLjQ3OWwuMDE2LS4wMDdhNS4xMjEgNS4xMjEgMCAwMC0xLjQ0MS0uMTIgNC45NjMgNC45NjMgMCAwMC0xLjIyOC4yNGMtLjM1OS4xMi0uNzA0LjI3LTEuMDE5LjQ1YTYuMTQ2IDYuMTQ2IDAgMDAtLjczMy40OTRjLS4yMTEuMTgtLjQyLjM2LS42MTUuNTU1LTEuMTIzIDEuMTUzLTEuNzY4IDIuNjgyLTIuMDIyIDQuMjU2LS4xNS45NzMtLjE1IDEuOTYtLjA5MSAyLjk1LjEwNSAxLjM5NS4zOTEgMi43ODcuOTQ1IDQuMDYyYTguNTE4IDguNTE4IDAgMDAxLjM0OCAyLjE3MyA4LjE0IDguMTQgMCAwMDMuMTMyIDIuMjMgNy45MzQgNy45MzQgMCAwMDIuMTEzLjU0Yy4wNzQuMDE1LjE0OS4wMTUuMjA5LjAxNXptLTIuOTM0LS4zOThhNC4xMDIgNC4xMDIgMCAwMS0uNDUtLjIyOCA4LjUgOC41IDAgMDEtMi4wMzgtMS41MzRjLTEuMDk0LTEuMTM3LTEuODI3LTIuNTY2LTIuMjQ3LTQuMDhhMTUuMTg0IDE1LjE4NCAwIDAxLS40OTUtMy4xNzIgMTIuMTQgMTIuMTQgMCAwMS4wNDYtMi4wODJjLjEzNS0xLjI1Ny40OTUtMi41MDEgMS4xMjQtMy41OGE2Ljg4OSA2Ljg4OSAwIDAxMS43ODMtMi4wNTMgNi4yMyA2LjIzIDAgMDExLjYzMy0uOSA1LjM2MyA1LjM2MyAwIDAxMy41MjItLjA0NWMuMDI5IDAgLjAyOSAwIC4wNDUuMDMuMDE1LjAxNS4wNDUuMDE1LjA2LjAzLjA0NS4wMTYuMTA0LjA0NS4xNjUuMDc0LjIzOS4xMi40NzkuMjcxLjcwNC40MmE2LjI5NCA2LjI5NCAwIDAxMi4wOTcgMi41MDJjLjQyLjkxNC42MTUgMS45MzQuNjMxIDIuOTM4LjAxNCAxLjA3OS0uMTggMi4xNTctLjY0NSAzLjE0NmE2LjQyIDYuNDIgMCAwMS0yLjYzOCAyLjgzMmMuMDkuMDMuMTguMDQ1LjI3MS4wNzUuMjI1LjA0NC40NDkuMDc0LjY4OC4wNzQgMS40NjguMDQ1IDIuODkyLS42NiAzLjk0LTEuNjQ3LjE5NS0uMTguMzc1LS4zNzUuNTQtLjU4NS4yMjUtLjI3LjQzNS0uNTQuNjE0LS44MjMuMjM5LS4zNzUuNDM1LS43NS42MTQtMS4xNTRhOC4xMTIgOC4xMTIgMCAwMC41MDktMS42NjRjLjE5Ni0xLjAwNC4yMTEtMi4wMjIuMTQ5LTMuMDI2LS4xMzUtMi4wMjItLjY3My00LjA0NS0xLjg0Mi01LjcyNGE5LjA1NCA5LjA1NCAwIDAwLS41NTUtLjcxOSA5Ljg2OCA5Ljg2OCAwIDAwLTEuMDYzLTEuMDM0IDguNDc3IDguNDc3IDAgMDAtMS4zNjMtLjkxNSA5LjkyNyA5LjkyNyAwIDAwLTEuNjkyLS41OThsLS4zLS4wNmMtLjIwOS0uMDMtLjQyLS4wNDQtLjYzNC0uMDZhOC40NTMgOC40NTMgMCAwMC0xLjAxNS4wMTZjLS43MDQuMDQ1LTEuNDEyLjE2LTIuMTEyLjMzN0M1Ljc5OSAxLjIyNyAyLjg2MyAzLjU2NiAxLjMgNi42N0ExMS44MzQgMTEuODM0IDAgMDAuMjM4IDkuODAxYTExLjgxIDExLjgxIDAgMDAtLjEwNCAzLjc3NWMuMTIgMS4wMi4zNzQgMi4wMjMuNzc4IDIuOTc3LjIyNy41Ny41MTEgMS4xMjQuODI1IDEuNjQ4IDEuMDk0IDEuNzgzIDIuNjgzIDMuMjM2IDQuNTEgNC4yNC42ODguMzkgMS40MDguNjkgMi4xNTcuOTQ0LjIyNi4wNzQuNDUuMTUuNjg5LjIxeiIvPjwvc3ZnPg=="/>
+<text x="374" y="543" font-size="15" font-weight="700" fill="#202124">Resume state</text>
+<text x="374" y="564" font-size="13" fill="#5f6368">one file per video;</text>
+<text x="374" y="582" font-size="13" fill="#5f6368">finished ones skipped</text>
+<rect x="612" y="300" width="226" height="98" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<image x="626" y="316" width="26" height="26" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjM0Y3OUFEIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTEuODQyLjYyNThDOS4zNjQ3LjY4MTMgNi45NzU0IDEuOTkwNiA1LjY0NiA0LjI5MzNjLS43NTkzIDEuMzE0NC0xLjA2NDcgMi43NjYyLS45NjYgNC4xNzQ1YTcuOTkgNy45OSAwIDAgMSAyLjY1NjgtLjQ1NDFsMS40NzA1LS4wMDEzYy0uMDA5My0uNTU5NC4xMjQ1LTEuMTI4NC40MjQ1LTEuNjQ4Mi44ODI3LTEuNTI4NCAyLjgzNy0yLjA1MjIgNC4zNjU0LTEuMTY5NSAxLjUyODQuODgyNCAyLjA1MTkgMi44MzY2IDEuMTY5NSA0LjM2NWwtMS40NzgyIDIuNTY0NyAxLjE5NTUgMi4wNzE0IDIuMzkxNC0uMDAwNCAxLjQ3NzUtMi41NjU1YzIuMDI2Mi0zLjUwODguODIzOS03Ljk5NTktMi42ODUzLTEwLjAyMTdDMTQuNDYxNC45MTE4IDEzLjEzOTYuNTk2NyAxMS44NDIuNjI1OG0tMS41NDUxIDguMDczLTIuOTYwNS4wMDI5QzMuMjg0NCA4LjcwMTcgMCAxMS45ODY3IDAgMTYuMDM4M2MwIDQuMDUyIDMuMjg0NCA3LjMzNjcgNy4zMzY0IDcuMzM2NyAxLjUxNzQgMCAyLjkyNjctLjQ2MDkgNC4wOTY3LTEuMjQ5N2E4IDggMCAwIDEtMS43Mi0yLjA3NDhsLS43MzY4LTEuMjczYy0uNDc5OS4yODgtMS4wMzkyLjQ1NjUtMS42Mzk1LjQ1NjUtMS43NjUgMC0zLjE5NTgtMS40MzA3LTMuMTk1OC0zLjE5NTggMC0xLjc2NDcgMS40MzA3LTMuMTk1NCAzLjE5NTgtMy4xOTU0bDIuOTYtLjAwMjIgMS4xOTYyLTIuMDcwOHptOS41ODcuNzQ3NWE3Ljk5IDcuOTkgMCAwIDEtLjkzNSAyLjUyNzhsLS43MzQ0IDEuMjc0NWMuNDg5Mi4yNzE3LjkxNS42NzE5IDEuMjE1MyAxLjE5Mi44ODIzIDEuNTI4LjM1ODUgMy40ODI2LTEuMTY5OSA0LjM2NS0xLjUyOC44ODIzLTMuNDgyOC4zNTg4LTQuMzY1MS0xLjE2OTZsLTEuNDgyLTIuNTYyOGgtMi4zOTE1TDguODI1NiAxNy4xNDRsMS40ODMgMi41NjI2YzIuMDI2MiAzLjUwOTEgNi41MTMgNC43MTEyIDEwLjAyMiAyLjY4NSAzLjUwODktMi4wMjU3IDQuNzExMi02LjUxMjUgMi42ODUzLTEwLjAyMTYtLjc1ODgtMS4zMTQ0LTEuODYzLTIuMzA1Mi0zLjEzMi0yLjkyMzciLz48L3N2Zz4K"/>
+<text x="664" y="333" font-size="15" font-weight="700" fill="#202124">File route</text>
+<text x="664" y="354" font-size="13" fill="#5f6368">download, pull audio,</text>
+<text x="664" y="372" font-size="13" fill="#5f6368">transcribe speech</text>
+<image x="810" y="372" width="16" height="16" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMDA3ODA4IiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMjEuNzIgMTcuOTFWNi41bC0uNTMtLjQ5TDkuMDUgMTguNTJsLTEuMjktLjA2TDI0IDEuNTNsLS4zMy0uOTUtMTEuOTMgMS01Ljc1IDYuNnYtLjIzbDQuNy01LjM5LTEuMzgtLjc3LTkuMTEuNzd2Mi44NWwxLjkxLjQ2di4wMWwuMTktLjAxLS41Ni42NnYxMC42Yy42MDktLjEyNiAxLjIyLS4yNDEgMS44My0uMzZMMTQuMTIgNS4yMmwuODMtLjA0TDAgMjEuNDRsOS42Ny44MiAxLjM1LS43NyA2LjgyLTYuNzR2Mi4xNWwtNS43MiA1LjU3IDExLjI2Ljk1LjM1LS45NHYtMy4xNmwtMy4yOS0uMThjLjQzNC0uNDAzLjg1OC0uODE2IDEuMjgtMS4yM3oiLz48L3N2Zz4="/>
+<rect x="612" y="410" width="226" height="98" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="626" y="426" width="26" height="26" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.2" fill="#4285F4"/><path d="M4 11a9 9 0 0 1 9 9" fill="none" stroke="#669DF6" stroke-width="2.4" stroke-linecap="round"/><path d="M4 4a16 16 0 0 1 16 16" fill="none" stroke="#4285F4" stroke-width="2.4" stroke-linecap="round"/></svg>
+<text x="664" y="443" font-size="15" font-weight="700" fill="#202124">YouTube route</text>
+<text x="664" y="464" font-size="13" fill="#5f6368">published captions,</text>
+<text x="664" y="482" font-size="13" fill="#5f6368">subtitle fallback</text>
+<rect x="902" y="300" width="226" height="98" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="916" y="316" width="26" height="26" viewBox="0 0 24 24"><path d="M8.5 7L3.5 12l5 5M15.5 7l5 5-5 5" fill="none" stroke="#4285F4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M13.5 4.5l-3 15" stroke="#669DF6" stroke-width="2.2" stroke-linecap="round"/></svg>
+<text x="954" y="333" font-size="15" font-weight="700" fill="#202124">Recipe runner</text>
+<text x="954" y="354" font-size="13" fill="#5f6368">recipe file, cost cap</text>
+<text x="954" y="372" font-size="13" fill="#5f6368">check, cached transcript</text>
+<text x="954" y="390" font-size="13" fill="#5f6368">sent to the gateway</text>
+<rect x="902" y="425" width="226" height="80" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="916" y="441" width="26" height="26" viewBox="0 0 24 24"><circle cx="5" cy="6" r="1.8" fill="#4285F4"/><circle cx="5" cy="12" r="1.8" fill="#34A853"/><circle cx="5" cy="18" r="1.8" fill="#FBBC04"/><path d="M9 6h11M9 12h11M9 18h7" stroke="#669DF6" stroke-width="2.4" stroke-linecap="round"/></svg>
+<text x="954" y="458" font-size="15" font-weight="700" fill="#202124">Tag check</text>
+<text x="954" y="479" font-size="13" fill="#5f6368">fixed topic list,</text>
+<text x="954" y="497" font-size="13" fill="#5f6368">five tags at most</text>
+<rect x="902" y="540" width="226" height="80" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<image x="916" y="556" width="26" height="26" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMWExYTFhIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMjIuMjcgMTkuMzg1SDEuNzNBMS43MyAxLjczIDAgMDEwIDE3LjY1NVY2LjM0NWExLjczIDEuNzMgMCAwMTEuNzMtMS43M2gyMC41NEExLjczIDEuNzMgMCAwMTI0IDYuMzQ1djExLjMwOGExLjczIDEuNzMgMCAwMS0xLjczIDEuNzMxek01Ljc2OSAxNS45MjN2LTQuNWwyLjMwOCAyLjg4NSAyLjMwNy0yLjg4NXY0LjVoMi4zMDhWOC4wNzhoLTIuMzA4bC0yLjMwNyAyLjg4NS0yLjMwOC0yLjg4NUgzLjQ2djcuODQ3ek0yMS4yMzIgMTJoLTIuMzA5VjguMDc3aC0yLjMwN1YxMmgtMi4zMDhsMy40NjEgNC4wMzl6Ii8+PC9zdmc+"/>
+<text x="954" y="573" font-size="15" font-weight="700" fill="#202124">Renderer</text>
+<text x="954" y="594" font-size="13" fill="#5f6368">markdown to a styled</text>
+<text x="954" y="612" font-size="13" fill="#5f6368">page, linked timestamps</text>
+<rect x="612" y="610" width="226" height="80" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="626" y="626" width="26" height="26" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="#4285F4" stroke-width="2"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18" fill="none" stroke="#669DF6" stroke-width="1.6"/></svg>
+<text x="664" y="643" font-size="15" font-weight="700" fill="#202124">YouTube</text>
+<text x="664" y="664" font-size="13" fill="#5f6368">captions and playlist</text>
+<text x="664" y="682" font-size="13" fill="#5f6368">details</text>
+<rect x="32" y="805" width="226" height="98" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="46" y="821" width="26" height="26" viewBox="0 0 24 24"><path d="M3.5 6h17l-2 14.5h-13z" fill="#FAAE40"/><rect x="2.5" y="3.5" width="19" height="4" rx="1" fill="#F38020"/><path d="M9 11.5h6" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>
+<text x="84" y="838" font-size="15" font-weight="700" fill="#202124">Notes folder</text>
+<text x="84" y="859" font-size="13" fill="#5f6368">one folder per video:</text>
+<text x="84" y="877" font-size="13" fill="#5f6368">notes, page, text</text>
+<image x="230" y="877" width="16" height="16" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMWExYTFhIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMjIuMjcgMTkuMzg1SDEuNzNBMS43MyAxLjczIDAgMDEwIDE3LjY1NVY2LjM0NWExLjczIDEuNzMgMCAwMTEuNzMtMS43M2gyMC41NEExLjczIDEuNzMgMCAwMTI0IDYuMzQ1djExLjMwOGExLjczIDEuNzMgMCAwMS0xLjczIDEuNzMxek01Ljc2OSAxNS45MjN2LTQuNWwyLjMwOCAyLjg4NSAyLjMwNy0yLjg4NXY0LjVoMi4zMDhWOC4wNzhoLTIuMzA4bC0yLjMwNyAyLjg4NS0yLjMwOC0yLjg4NUgzLjQ2djcuODQ3ek0yMS4yMzIgMTJoLTIuMzA5VjguMDc3aC0yLjMwN1YxMmgtMi4zMDhsMy40NjEgNC4wMzl6Ii8+PC9zdmc+"/>
+<rect x="322" y="805" width="226" height="98" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="336" y="821" width="26" height="26" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3" fill="#F38020"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13c0 1.7-3.6 3-8 3s-8-1.3-8-3z" fill="#FAAE40"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" fill="none" stroke="#fff" stroke-width="1.4"/></svg>
+<text x="374" y="838" font-size="15" font-weight="700" fill="#202124">Drive staging</text>
+<text x="374" y="859" font-size="13" fill="#5f6368">flat-named copies and</text>
+<text x="374" y="877" font-size="13" fill="#5f6368">an index of all videos</text>
+<rect x="612" y="805" width="226" height="80" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<image x="626" y="821" width="26" height="26" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjM0Y3OUFEIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTEuODQyLjYyNThDOS4zNjQ3LjY4MTMgNi45NzU0IDEuOTkwNiA1LjY0NiA0LjI5MzNjLS43NTkzIDEuMzE0NC0xLjA2NDcgMi43NjYyLS45NjYgNC4xNzQ1YTcuOTkgNy45OSAwIDAgMSAyLjY1NjgtLjQ1NDFsMS40NzA1LS4wMDEzYy0uMDA5My0uNTU5NC4xMjQ1LTEuMTI4NC40MjQ1LTEuNjQ4Mi44ODI3LTEuNTI4NCAyLjgzNy0yLjA1MjIgNC4zNjU0LTEuMTY5NSAxLjUyODQuODgyNCAyLjA1MTkgMi44MzY2IDEuMTY5NSA0LjM2NWwtMS40NzgyIDIuNTY0NyAxLjE5NTUgMi4wNzE0IDIuMzkxNC0uMDAwNCAxLjQ3NzUtMi41NjU1YzIuMDI2Mi0zLjUwODguODIzOS03Ljk5NTktMi42ODUzLTEwLjAyMTdDMTQuNDYxNC45MTE4IDEzLjEzOTYuNTk2NyAxMS44NDIuNjI1OG0tMS41NDUxIDguMDczLTIuOTYwNS4wMDI5QzMuMjg0NCA4LjcwMTcgMCAxMS45ODY3IDAgMTYuMDM4M2MwIDQuMDUyIDMuMjg0NCA3LjMzNjcgNy4zMzY0IDcuMzM2NyAxLjUxNzQgMCAyLjkyNjctLjQ2MDkgNC4wOTY3LTEuMjQ5N2E4IDggMCAwIDEtMS43Mi0yLjA3NDhsLS43MzY4LTEuMjczYy0uNDc5OS4yODgtMS4wMzkyLjQ1NjUtMS42Mzk1LjQ1NjUtMS43NjUgMC0zLjE5NTgtMS40MzA3LTMuMTk1OC0zLjE5NTggMC0xLjc2NDcgMS40MzA3LTMuMTk1NCAzLjE5NTgtMy4xOTU0bDIuOTYtLjAwMjIgMS4xOTYyLTIuMDcwOHptOS41ODcuNzQ3NWE3Ljk5IDcuOTkgMCAwIDEtLjkzNSAyLjUyNzhsLS43MzQ0IDEuMjc0NWMuNDg5Mi4yNzE3LjkxNS42NzE5IDEuMjE1MyAxLjE5Mi44ODIzIDEuNTI4LjM1ODUgMy40ODI2LTEuMTY5OSA0LjM2NS0xLjUyOC44ODIzLTMuNDgyOC4zNTg4LTQuMzY1MS0xLjE2OTZsLTEuNDgyLTIuNTYyOGgtMi4zOTE1TDguODI1NiAxNy4xNDRsMS40ODMgMi41NjI2YzIuMDI2MiAzLjUwOTEgNi41MTMgNC43MTEyIDEwLjAyMiAyLjY4NSAzLjUwODktMi4wMjU3IDQuNzExMi02LjUxMjUgMi42ODUzLTEwLjAyMTYtLjc1ODgtMS4zMTQ0LTEuODYzLTIuMzA1Mi0zLjEzMi0yLjkyMzciLz48L3N2Zz4K"/>
+<text x="664" y="838" font-size="15" font-weight="700" fill="#202124">rclone sync</text>
+<text x="664" y="859" font-size="13" fill="#5f6368">yt-notes sync-drive</text>
+<rect x="902" y="805" width="226" height="80" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="916" y="821" width="26" height="26" viewBox="0 0 24 24"><path d="M7 19a5 5 0 0 1-.6-10A6.5 6.5 0 0 1 19 9.6 4.7 4.7 0 0 1 18 19z" fill="#AECBFA" stroke="#4285F4" stroke-width="1.8" stroke-linejoin="round"/></svg>
+<text x="954" y="838" font-size="15" font-weight="700" fill="#202124">Drive folder</text>
+<text x="954" y="859" font-size="13" fill="#5f6368">a mirror; the index</text>
+<text x="954" y="877" font-size="13" fill="#5f6368">opens as a sheet</text>
+<rect x="34" y="88" width="222" height="56" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="48" y="104" width="26" height="26" viewBox="0 0 24 24"><rect x="3" y="3.5" width="18" height="7" rx="1.6" fill="#4285F4"/><rect x="3" y="13.5" width="18" height="7" rx="1.6" fill="#669DF6"/><circle cx="7" cy="7" r="1.1" fill="#fff"/><circle cx="7" cy="17" r="1.1" fill="#fff"/></svg>
+<text x="86" y="121" font-size="15" font-weight="700" fill="#202124">Live</text>
+<path d="M34,176 L250,176" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M258,340 L290,340 L290,395 L322,395" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M258,450 L290,450 L290,395" fill="none" stroke="#80868b" stroke-width="1.6"/>
+<path d="M435,444 L435,510" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M548,395 L580,395 L580,349 L612,349" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M548,395 L580,395 L580,459 L612,459" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M800,200 L800,300" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M800,610 L800,508" fill="none" stroke="#80868b" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+<path d="M1090,200 L1090,300" fill="none" stroke="#80868b" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+<path d="M838,349 L902,349" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M838,459 L870,459 L870,349 L902,349" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M1015,398 L1015,425" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M1015,505 L1015,540" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M1015,620 L1015,726 L230,726 L230,805" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M258,854 L322,854" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M548,845 L612,845" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M838,845 L902,845" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="142" y="212" font-size="12.5" fill="#5f6368" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">data flow; dashed: read or return</text>
+<text x="276" y="332" font-size="12.5" fill="#5f6368" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">run</text>
+<text x="441" y="484" font-size="12.5" fill="#5f6368" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">skips done</text>
+<text x="806" y="235" font-size="12.5" fill="#5f6368" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">video</text>
+<text x="806" y="553" font-size="12.5" fill="#5f6368" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">captions</text>
+<text x="1084" y="235" font-size="12.5" fill="#5f6368" text-anchor="end" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">notes text</text>
+<text x="870" y="341" font-size="12.5" fill="#5f6368" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">text</text>
+<text x="560" y="720" font-size="12.5" fill="#5f6368" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">saves</text>
+<text x="290" y="836" font-size="12.5" fill="#5f6368" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">hard links</text>
+<text x="880" y="836" font-size="12.5" fill="#5f6368" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">copies</text>
+</svg>
