@@ -343,18 +343,17 @@ def test_html_js_playlist_banner_visible_only_for_video_in_playlist():
     assert "playlist_scope" in resp.text
 
 
-def test_html_default_model_is_sonnet():
+def test_html_default_model_is_haiku():
     resp = client.get("/")
     html = resp.text
-    # Sonnet radio must appear before Haiku and must be checked
+    # The form matches the recipe and CLI: Haiku is checked; Sonnet stays the first, opt-in option.
+    # Videos an hour or longer still move to Sonnet on their own (recipe auto_upgrade_minutes).
     sonnet_pos = html.find('value="sonnet"')
     haiku_pos = html.find('value="haiku"')
     assert sonnet_pos != -1
     assert haiku_pos != -1
-    assert sonnet_pos < haiku_pos
-    # The checked attribute must be on the sonnet radio, not the haiku one
-    sonnet_block = html[sonnet_pos - 100 : sonnet_pos + 50]
-    assert "checked" in sonnet_block
+    assert "checked" in html[haiku_pos : haiku_pos + 30]
+    assert "checked" not in html[sonnet_pos : sonnet_pos + 30]
 
 
 def test_faq_page_returns_200():
