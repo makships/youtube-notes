@@ -772,11 +772,11 @@ yt-notes local "/Users/you/Downloads/recording.mp4"</pre>
       <table class="faq-table">
         <thead><tr><th>Model</th><th>Quality</th><th>Speed</th><th>Cost</th><th>Best for</th></tr></thead>
         <tbody>
-          <tr><td>__SONNET__ (default)</td><td>High</td><td>Moderate</td><td>Higher</td><td>Important or long videos where depth matters</td></tr>
-          <tr><td>__HAIKU__</td><td>Good</td><td>Fast</td><td>Lowest</td><td>Quick summaries, playlists, high-volume batches</td></tr>
+          <tr><td>__SONNET__</td><td>High</td><td>Moderate</td><td>Higher</td><td>Important or long videos where depth matters</td></tr>
+          <tr><td>__HAIKU__ (default)</td><td>Good</td><td>Fast</td><td>Lowest</td><td>Quick summaries, playlists, high-volume batches</td></tr>
         </tbody>
       </table>
-      <p>__SONNET__ is selected by default. Switch to __HAIKU__ for cost-sensitive runs.</p>
+      <p>__HAIKU__ is selected by default, matching the recipe; videos an hour or longer move to __SONNET__ on their own. Pick __SONNET__ to use it for any video.</p>
     </section>
 
     <!-- OUTPUT TYPES -->
@@ -1121,10 +1121,10 @@ _HTML_PAGE = """\
             <div class="bar-group bar-model">
               <span class="bar-group-label llm-label">Model</span>
               <label class="radio-option">
-                <input type="radio" name="model" value="sonnet" checked> __SONNET__
+                <input type="radio" name="model" value="sonnet"> __SONNET__
               </label>
               <label class="radio-option">
-                <input type="radio" name="model" value="haiku"> __HAIKU__
+                <input type="radio" name="model" value="haiku" checked> __HAIKU__
               </label>
             </div>
 
@@ -1479,7 +1479,7 @@ _HTML_PAGE = """\
       const recipeEl = document.querySelector('input[name=recipe]:checked');
       const recipe = recipeEl ? recipeEl.value : 'notes';
       const modelEl = document.querySelector('input[name=model]:checked');
-      const sonnet = modelEl ? modelEl.value === 'sonnet' : true;
+      const sonnet = modelEl ? modelEl.value === 'sonnet' : false;
 
       setError('');
       document.getElementById('submit-btn').disabled = true;
@@ -1532,7 +1532,7 @@ _HTML_PAGE = """\
       const recipeEl = document.querySelector('input[name=drive-recipe]:checked');
       const recipe = recipeEl ? recipeEl.value : 'notes';
       const modelEl = document.querySelector('input[name=drive-model]:checked');
-      const sonnet = modelEl ? modelEl.value === 'sonnet' : true;
+      const sonnet = modelEl ? modelEl.value === 'sonnet' : false;
 
       setError('', 'drive-error-msg');
       document.getElementById('drive-submit-btn').disabled = true;
